@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================
+       ABOUT PAGE - about.html
+       Student Portfolio | Alex Morgan
+       ============================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me | Alex Morgan Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div id="page-loader"><div class="loader-ring"></div></div>
+
+  <!-- ============================================
+       NAVIGATION BAR
+       ============================================ -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="logo-box">AM</div>
+        <span class="logo-text">Alex Morgan</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav gap-1 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door me-1"></i>Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html"><i class="bi bi-person me-1"></i>About</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html"><i class="bi bi-bar-chart me-1"></i>Skills</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              <i class="bi bi-grid me-1"></i>Pages
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="projects.html"><i class="bi bi-code-square me-2"></i>Projects</a></li>
+              <li><a class="dropdown-item" href="contact.html"><i class="bi bi-envelope me-2"></i>Contact</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a href="resume.pdf" download class="btn-resume"><i class="bi bi-download"></i> Resume</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       PAGE HEADER
+       ============================================ -->
+  <div class="page-header">
+    <div class="container position-relative">
+      <div class="page-header-badge">
+        <i class="bi bi-person-circle"></i> About Me
+      </div>
+      <h1>Know Me Better</h1>
+      <p>A passionate developer with a love for clean code and creative design.</p>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active">About</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ============================================
+       ABOUT MAIN SECTION
+       ============================================ -->
+  <section style="background:var(--dark);">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+
+        <!-- Left: Profile Image -->
+        <div class="col-lg-5 reveal">
+          <div class="about-img-wrapper">
+            <!-- Responsive Image (Bootstrap img-fluid) -->
+            <div class="img-fluid about-main-img" style="height:420px;background:linear-gradient(135deg,#1e293b 0%,#0f172a 100%);border-radius:20px;border:1px solid var(--border-color);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;">
+              <div style="width:120px;height:120px;border-radius:50%;background:var(--gradient);display:flex;align-items:center;justify-content:center;font-size:3.5rem;color:#fff;font-weight:700;font-family:var(--font-heading);">AM</div>
+              <p style="color:var(--text-muted);font-size:0.85rem;">Your Profile Photo Here</p>
+            </div>
+
+            <!-- Absolute-positioned experience badge -->
+            <div class="about-experience-badge">
+              <div class="exp-number">3+</div>
+              <div class="exp-text">Years of<br>Learning</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Info -->
+        <div class="col-lg-7 reveal reveal-delay-2">
+          <div class="section-label">Who Am I</div>
+          <h2 class="section-title">Computer Science<br>Student & Developer</h2>
+          <p style="color:var(--text-muted);margin-bottom:1.8rem;line-height:1.8;">
+            Hi! I'm Alex Morgan, a dedicated Computer Science student with a passion for front-end web development.
+            I enjoy translating creative designs into functional, pixel-perfect websites. My academic journey has
+            equipped me with strong foundations in programming, problem-solving, and UI design principles.
+          </p>
+
+          <!-- Personal Info Table -->
+          <h6 style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-muted);margin-bottom:1rem;">Personal Info</h6>
+          <table class="info-table mb-4">
+            <tr>
+              <td><i class="bi bi-person me-2 text-primary"></i>Name</td>
+              <td>Alex Morgan</td>
+            </tr>
+            <tr>
+              <td><i class="bi bi-mortarboard me-2 text-primary"></i>Degree</td>
+              <td>B.Sc. Computer Science (3rd Year)</td>
+            </tr>
+            <tr>
+              <td><i class="bi bi-geo-alt me-2 text-primary"></i>Location</td>
+              <td>New York, NY, USA</td>
+            </tr>
+            <tr>
+              <td><i class="bi bi-envelope me-2 text-primary"></i>Email</td>
+              <td>alex@student.edu</td>
+            </tr>
+            <tr>
+              <td><i class="bi bi-telephone me-2 text-primary"></i>Phone</td>
+              <td>+1 (555) 234-5678</td>
+            </tr>
+            <tr>
+              <td><i class="bi bi-calendar me-2 text-primary"></i>Available</td>
+              <td><span style="color:#34d399;">Open to Internships &amp; Projects</span></td>
+            </tr>
+          </table>
+
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="contact.html" class="btn-primary-custom"><i class="bi bi-chat-dots"></i> Get In Touch</a>
+            <a href="resume.pdf" download class="btn-resume"><i class="bi bi-download"></i> Download CV</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       EDUCATION TIMELINE
+       ============================================ -->
+  <section style="background:var(--darker);">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <div class="section-label mx-auto justify-content-center">My Journey</div>
+        <h2 class="section-title">Education &amp; Background</h2>
+      </div>
+
+      <div class="row g-5">
+        <!-- Education Timeline -->
+        <div class="col-lg-6 reveal">
+          <h5 class="mb-4" style="color:#94a3b8;font-size:0.85rem;text-transform:uppercase;letter-spacing:0.1em;"><i class="bi bi-mortarboard me-2 text-primary"></i>Education</h5>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">2022 – Present</div>
+              <div class="timeline-title">B.Sc. Computer Science</div>
+              <div class="timeline-sub">State University of New York • GPA: 3.8/4.0</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2019 – 2022</div>
+              <div class="timeline-title">High School Diploma</div>
+              <div class="timeline-sub">Lincoln High School • Valedictorian</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2021</div>
+              <div class="timeline-title">Web Development Bootcamp</div>
+              <div class="timeline-sub">Udemy — 60+ hours, HTML/CSS/JS</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Experience Timeline -->
+        <div class="col-lg-6 reveal reveal-delay-2">
+          <h5 class="mb-4" style="color:#94a3b8;font-size:0.85rem;text-transform:uppercase;letter-spacing:0.1em;"><i class="bi bi-briefcase me-2 text-primary"></i>Experience &amp; Activities</h5>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-year">2023 – Present</div>
+              <div class="timeline-title">Web Developer (Freelance)</div>
+              <div class="timeline-sub">Building small business websites &amp; portfolios</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2023</div>
+              <div class="timeline-title">CS Club President</div>
+              <div class="timeline-sub">SUNY CS Club — Organized hackathons &amp; workshops</div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-year">2022</div>
+              <div class="timeline-title">Hackathon Participant</div>
+              <div class="timeline-sub">HackNY 2022 — Built a community resource finder app</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FUN FACTS / COUNTER SECTION
+       ============================================ -->
+  <section style="background:var(--dark);">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-lg-3 reveal">
+          <div class="card-dark">
+            <div class="counter-num" data-target="15" data-suffix="+">0+</div>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-top:0.4rem;">Projects Completed</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal reveal-delay-1">
+          <div class="card-dark">
+            <div class="counter-num" data-target="8" data-suffix="+">0+</div>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-top:0.4rem;">Technologies Known</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal reveal-delay-2">
+          <div class="card-dark">
+            <div class="counter-num" data-target="500" data-suffix="+">0+</div>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-top:0.4rem;">Hours of Coding</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal reveal-delay-3">
+          <div class="card-dark">
+            <div class="counter-num" data-target="3" data-suffix="">0</div>
+            <p style="color:var(--text-muted);font-size:0.88rem;margin-top:0.4rem;">Awards Won</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       INTERESTS SECTION
+       ============================================ -->
+  <section style="background:var(--darker);">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <div class="section-label mx-auto justify-content-center">Hobbies</div>
+        <h2 class="section-title">Beyond Coding</h2>
+      </div>
+      <div class="row g-4">
+        <!-- Using CSS Grid for this section -->
+        <div class="col reveal">
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem;">
+            <div class="card-dark text-center">
+              <i class="bi bi-camera" style="font-size:2rem;color:var(--primary);display:block;margin-bottom:0.7rem;"></i>
+              <strong style="font-size:0.9rem;">Photography</strong>
+            </div>
+            <div class="card-dark text-center">
+              <i class="bi bi-book" style="font-size:2rem;color:var(--accent);display:block;margin-bottom:0.7rem;"></i>
+              <strong style="font-size:0.9rem;">Reading</strong>
+            </div>
+            <div class="card-dark text-center">
+              <i class="bi bi-controller" style="font-size:2rem;color:#34d399;display:block;margin-bottom:0.7rem;"></i>
+              <strong style="font-size:0.9rem;">Gaming</strong>
+            </div>
+            <div class="card-dark text-center">
+              <i class="bi bi-music-note-beamed" style="font-size:2rem;color:#a78bfa;display:block;margin-bottom:0.7rem;"></i>
+              <strong style="font-size:0.9rem;">Music</strong>
+            </div>
+            <div class="card-dark text-center">
+              <i class="bi bi-bicycle" style="font-size:2rem;color:#fb923c;display:block;margin-bottom:0.7rem;"></i>
+              <strong style="font-size:0.9rem;">Cycling</strong>
+            </div>
+            <div class="card-dark text-center">
+              <i class="bi bi-airplane" style="font-size:2rem;color:#38bdf8;display:block;margin-bottom:0.7rem;"></i>
+              <strong style="font-size:0.9rem;">Traveling</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER (Same across all pages)
+       ============================================ -->
+  <footer>
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-logo">
+            <div class="logo-box" style="width:32px;height:32px;font-size:0.85rem;">AM</div>
+            <span class="logo-text">Alex Morgan</span>
+          </div>
+          <p class="footer-desc">A passionate CS student building clean, modern, and responsive web experiences.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <p class="footer-heading">Pages</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <p class="footer-heading">Tech Stack</p>
+          <ul class="footer-links">
+            <li><a href="#">HTML5</a></li>
+            <li><a href="#">CSS3</a></li>
+            <li><a href="#">Bootstrap</a></li>
+            <li><a href="#">JavaScript</a></li>
+            <li><a href="#">Git</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-12">
+          <p class="footer-heading">Get In Touch</p>
+          <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0.5rem;"><i class="bi bi-envelope me-2 text-primary"></i>alex@student.edu</p>
+          <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:1.2rem;"><i class="bi bi-geo-alt me-2 text-primary"></i>New York, NY, USA</p>
+          <a href="resume.pdf" download class="btn-resume" style="font-size:0.82rem;padding:0.5rem 1.2rem;">
+            <i class="bi bi-download"></i> Download Resume
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Alex Morgan. All rights reserved.</p>
+        <p>Made with <span>♥</span> using HTML, CSS &amp; Bootstrap</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTop" onclick="scrollToTop()"><i class="bi bi-chevron-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

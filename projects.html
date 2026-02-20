@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================
+       PROJECTS PAGE - projects.html
+       Student Portfolio | Alex Morgan
+       ============================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Alex Morgan Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="page-loader"><div class="loader-ring"></div></div>
+
+  <!-- ============================================
+       NAVIGATION BAR
+       ============================================ -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <div class="logo-box">AM</div>
+        <span class="logo-text">Alex Morgan</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav gap-1 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door me-1"></i>Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html"><i class="bi bi-person me-1"></i>About</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html"><i class="bi bi-bar-chart me-1"></i>Skills</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              <i class="bi bi-grid me-1"></i>Pages
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="projects.html"><i class="bi bi-code-square me-2"></i>Projects</a></li>
+              <li><a class="dropdown-item" href="contact.html"><i class="bi bi-envelope me-2"></i>Contact</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a href="resume.pdf" download class="btn-resume"><i class="bi bi-download"></i> Resume</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       PAGE HEADER
+       ============================================ -->
+  <div class="page-header">
+    <div class="container position-relative">
+      <div class="page-header-badge"><i class="bi bi-folder2-open"></i> Portfolio</div>
+      <h1>My Projects</h1>
+      <p>A curated selection of projects built during my academic journey.</p>
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active">Projects</li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <!-- ============================================
+       PROJECTS SECTION
+       ============================================ -->
+  <section style="background:var(--dark);">
+    <div class="container">
+
+      <!-- Filter Buttons -->
+      <div class="project-filter reveal mb-4">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="ui">UI/UX</button>
+        <button class="filter-btn" data-filter="app">App</button>
+        <button class="filter-btn" data-filter="academic">Academic</button>
+      </div>
+
+      <!-- Projects Grid (Bootstrap Grid System) -->
+      <div class="row g-4">
+
+        <!-- Project 1 -->
+        <div class="col-md-6 col-lg-4 project-item reveal" data-category="web">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-img" style="background:linear-gradient(135deg,#0d6efd22,#1e293b);display:flex;align-items:center;justify-content:center;">
+                <i class="bi bi-shop" style="font-size:4rem;color:var(--primary);opacity:0.5;"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" title="Live Demo"><i class="bi bi-eye"></i></a>
+                <a href="#" title="GitHub Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">Bootstrap</span>
+              </div>
+              <h3 class="project-title">E-Commerce Landing Page</h3>
+              <p class="project-desc">A fully responsive product landing page built with Bootstrap 5. Features a modern hero section, product grid, and animated CTA buttons.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-md-6 col-lg-4 project-item reveal reveal-delay-1" data-category="web">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-img" style="background:linear-gradient(135deg,#6610f222,#1e293b);display:flex;align-items:center;justify-content:center;">
+                <i class="bi bi-newspaper" style="font-size:4rem;color:#a78bfa;opacity:0.5;"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" title="Live Demo"><i class="bi bi-eye"></i></a>
+                <a href="#" title="GitHub Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS Grid</span>
+                <span class="project-tag">JS</span>
+              </div>
+              <h3 class="project-title">News Magazine Layout</h3>
+              <p class="project-desc">A CSS Grid-based newspaper-style layout demonstrating complex grid areas, float-based columns, and responsive breakpoints.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-md-6 col-lg-4 project-item reveal reveal-delay-2" data-category="ui">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-img" style="background:linear-gradient(135deg,#f0a50022,#1e293b);display:flex;align-items:center;justify-content:center;">
+                <i class="bi bi-kanban" style="font-size:4rem;color:var(--accent);opacity:0.5;"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" title="Live Demo"><i class="bi bi-eye"></i></a>
+                <a href="#" title="GitHub Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">Figma</span>
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+              </div>
+              <h3 class="project-title">Dashboard UI Design</h3>
+              <p class="project-desc">A clean admin dashboard designed in Figma and implemented in HTML/CSS. Uses Flexbox layout with light and dark mode support.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-md-6 col-lg-4 project-item reveal" data-category="app">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-img" style="background:linear-gradient(135deg,#34d39922,#1e293b);display:flex;align-items:center;justify-content:center;">
+                <i class="bi bi-check2-square" style="font-size:4rem;color:#34d399;opacity:0.5;"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" title="Live Demo"><i class="bi bi-eye"></i></a>
+                <a href="#" title="GitHub Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">JavaScript</span>
+              </div>
+              <h3 class="project-title">To-Do List App</h3>
+              <p class="project-desc">An interactive task manager with add/delete/complete functionality. Uses vanilla JavaScript DOM manipulation and localStorage for persistence.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="col-md-6 col-lg-4 project-item reveal reveal-delay-1" data-category="academic">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-img" style="background:linear-gradient(135deg,#38bdf822,#1e293b);display:flex;align-items:center;justify-content:center;">
+                <i class="bi bi-graph-up-arrow" style="font-size:4rem;color:#38bdf8;opacity:0.5;"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" title="Live Demo"><i class="bi bi-eye"></i></a>
+                <a href="#" title="GitHub Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">Python</span>
+                <span class="project-tag">Data Analysis</span>
+              </div>
+              <h3 class="project-title">Student Grade Analyzer</h3>
+              <p class="project-desc">A Python-based data analysis project that processes CSV student grade data, calculates statistics, and generates visual reports.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="col-md-6 col-lg-4 project-item reveal reveal-delay-2" data-category="web">
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <div class="project-img" style="background:linear-gradient(135deg,#fb923c22,#1e293b);display:flex;align-items:center;justify-content:center;">
+                <i class="bi bi-person-circle" style="font-size:4rem;color:#fb923c;opacity:0.5;"></i>
+              </div>
+              <div class="project-overlay">
+                <a href="#" title="Live Demo"><i class="bi bi-eye"></i></a>
+                <a href="#" title="GitHub Code"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">Bootstrap</span>
+                <span class="project-tag">JS</span>
+              </div>
+              <h3 class="project-title">Student Portfolio Website</h3>
+              <p class="project-desc">This very project! A multi-page responsive portfolio demonstrating HTML5, CSS3, Bootstrap, and JavaScript front-end concepts.</p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div>
+  </section>
+
+  <!-- ============================================
+       GITHUB CTA
+       ============================================ -->
+  <section style="background:var(--darker);">
+    <div class="container text-center reveal">
+      <div class="section-label mx-auto justify-content-center mb-3">Open Source</div>
+      <h2 class="section-title">More on GitHub</h2>
+      <p style="color:var(--text-muted);max-width:500px;margin:1rem auto 2rem;">
+        All my projects are open source and available on GitHub. Feel free to explore, fork, and contribute!
+      </p>
+      <a href="https://github.com" target="_blank" class="btn-primary-custom" style="font-size:1rem;padding:0.9rem 2.2rem;">
+        <i class="fab fa-github"></i> View GitHub Profile
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer>
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-logo">
+            <div class="logo-box" style="width:32px;height:32px;font-size:0.85rem;">AM</div>
+            <span class="logo-text">Alex Morgan</span>
+          </div>
+          <p class="footer-desc">A passionate CS student building clean, modern, and responsive web experiences.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <p class="footer-heading">Pages</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3 col-6">
+          <p class="footer-heading">Tech Stack</p>
+          <ul class="footer-links">
+            <li><a href="#">HTML5</a></li>
+            <li><a href="#">CSS3</a></li>
+            <li><a href="#">Bootstrap</a></li>
+            <li><a href="#">JavaScript</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-12">
+          <p class="footer-heading">Get In Touch</p>
+          <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:0.5rem;"><i class="bi bi-envelope me-2 text-primary"></i>alex@student.edu</p>
+          <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:1.2rem;"><i class="bi bi-geo-alt me-2 text-primary"></i>New York, NY, USA</p>
+          <a href="resume.pdf" download class="btn-resume" style="font-size:0.82rem;padding:0.5rem 1.2rem;">
+            <i class="bi bi-download"></i> Download Resume
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Alex Morgan. All rights reserved.</p>
+        <p>Made with <span>♥</span> using HTML, CSS &amp; Bootstrap</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTop" onclick="scrollToTop()"><i class="bi bi-chevron-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
